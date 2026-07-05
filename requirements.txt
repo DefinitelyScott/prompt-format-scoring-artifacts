@@ -1,0 +1,4 @@
+# The experiment itself runs on the Python standard library only.
+# These are for development and the OPTIONAL real-LLM regeneration path.
+pytest>=8.0,<9
+openai>=1.0,<2   # optional: only needed for scoring_artifacts/llm_backend.py
